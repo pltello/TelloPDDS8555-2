@@ -1,7 +1,7 @@
 # Building Regression Models in Python Using the Abalone Dataset
 
 **Python File:** 
-TelloP_DDS8555-2.ipynb
+TelloPDDS8555-2.ipynb
 
 **Datasets:** 
 - Carseats.csv
